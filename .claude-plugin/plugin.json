@@ -1,0 +1,25 @@
+{
+  "name": "sulvo",
+  "displayName": "Sulvo",
+  "version": "0.5.0",
+  "description": "Publisher revenue diagnostic",
+  "author": {
+    "name": "Sulvo",
+    "url": "https://sulvo.com"
+  },
+  "homepage": "https://sulvo.com",
+  "license": "UNLICENSED",
+  "keywords": [
+    "ad revenue",
+    "lost impressions",
+    "CPM",
+    "ads.txt",
+    "ad blocker",
+    "publisher diagnostic"
+  ],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://sulvo.com/developers",
+  "supportUrl": "https://sulvo.com/contact",
+  "privacyPolicyUrl": "https://sulvo.com/privacy",
+  "termsOfServiceUrl": "https://sulvo.com/terms"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "publisher-revenue-audit": {
+      "type": "http",
+      "url": "https://publisher-revenue-audit.sulvo.com/chatgpt/mcp"
+    }
+  }
+}
