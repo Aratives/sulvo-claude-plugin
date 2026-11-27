@@ -14,9 +14,13 @@ Enable the plugin and allow Claude to connect to Sulvo when prompted. The public
 
 The results appear in your conversation. A public check can identify a configuration issue. To measure its effect on earnings, compare the findings with your publisher reports.
 
-## PDF reports and privacy
+## Outside services and privacy
 
-To receive a PDF, explicitly ask Claude to email a diagnostic report and give the recipient address. Sulvo uses SendGrid to send the report with open and click tracking disabled. You can read the results in chat even if sending fails. When the provider accepts a message, inbox delivery is still unconfirmed.
+For a site check, Claude sends your public domain, selected options, and any diagnostic figures you supply to Sulvo’s server, hosted on Railway. Sulvo checks the site’s public pages and configuration files and returns the findings to Claude.
+
+If you request a page-speed check, Sulvo sends the public homepage URL to Google PageSpeed Insights for performance results. The request excludes your email address and any diagnostic figures you supplied.
+
+To receive a PDF, explicitly ask Claude to email a diagnostic report and give the recipient address. SendGrid receives the recipient email address and PDF to deliver the report. Sulvo disables open and click tracking. You can read the results in chat even if sending fails. When the provider accepts a message, inbox delivery is still unconfirmed.
 
 Sulvo processes reports in memory. Its hashed records for duplicate prevention and rate limits expire within 24 hours. SendGrid may retain operational delivery records. Sulvo does not use these diagnostic requests for sales leads or marketing. The checklist and ordinary checks run without an email address.
 
